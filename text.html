@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Every screen as text: Keeping the library in the family</title>
+<meta name="description" content="A text version of a clickable prototype for a product manager work sample by Mara Rudolph. All people and data are made up. It is not a Legacybox product.">
+<style>
+  body { font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: #17211f; background: #f7f8f6; margin: 0; }
+  main { max-width: 44rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+  h1 { font-size: 1.6rem; line-height: 1.2; margin: 0 0 .5rem; color: #0b3d38; }
+  h2 { font-size: 1.25rem; margin: 2.5rem 0 .75rem; padding-top: 1rem; border-top: 2px solid #0b3d38; color: #0b3d38; }
+  h3 { font-size: 1.05rem; margin: 0 0 .25rem; }
+  section { background: #fff; border: 1px solid #dde2de; border-radius: 10px; padding: 1rem 1.1rem; margin: 0 0 1rem; }
+  p { margin: 0 0 .5rem; }
+  .meta { color: #5d6966; font-size: .875rem; }
+  .c { color: #0b3d38; }
+  .sheet { border-left: 3px solid #9db7b0; padding-left: .8rem; margin: .75rem 0; }
+  .note { background: #eaf1ee; border-radius: 6px; padding: .5rem .7rem; margin: .75rem 0 0; font-size: .925rem; }
+  a { color: #0b3d38; }
+</style>
+</head>
+<body>
+<main>
+<h1>Every screen as text</h1>
+<p>This page lists what each screen of the clickable prototype says, in order, for anyone who can't run it or who is reading with a tool. The clickable version is at <a href="index.html">index.html</a>.</p>
+<p>It is a work sample by Mara Rudolph for the exercise "Keeping the library in the family". All people and data are made up, nothing is sent or stored, and it is not a Legacybox product.</p>
+<p>The prototype covers two paths. First, a member (Linda) invites her sister (Diane) and picks her role, and Diane accepts and opens the library. Second, a son (Daniel) tells us his mother, the member, has died, asks to take over her library, and sees what happens next, when, and what happens to the memories meanwhile.</p>
+<p class="meta">Lines marked [Button] can be tapped. Lines marked [Field] are form fields, shown with their sample values. 32 screens.</p>
+<section>
+<h3>1. Start</h3>
+<p class="meta">Address: index.html#home</p>
+<p><b>Keeping the library in the family</b></p>
+<p>A clickable work sample. The people are made up, nothing is sent or stored, and no real document or ID is collected.</p>
+<p>1</p>
+<p><b>Linda invites family</b></p>
+<p>Linda Hayes owns a library of 14 tapes and 300 photos. She invites her sister Diane and her brother, and picks a role for each. Diane accepts and opens it.</p>
+<p class="c">[Button] Start as Linda</p>
+<p>2</p>
+<p><b>Daniel reports his mother's death</b></p>
+<p>Linda has died. Her son Daniel was never invited and isn't her legacy contact, which is where every family is on launch day. He asks to take over her library.</p>
+<p class="c">[Button] Start as Daniel</p>
+<p>3</p>
+<p><b>What Linda sees, if she is alive</b></p>
+<p>Anyone can report a death. This is the message Linda gets, and what one tap does.</p>
+<p class="c">[Button] See Linda's message</p>
+<p>The paths are separate stories: in the second, Linda never invited anyone.</p>
+</section>
+
+<h2>Linda invites family</h2>
+<section>
+<h3>2. Linda's library</h3>
+<p class="meta">Address: index.html#linda-home · You are Linda, the owner</p>
+<p><b>Memories</b></p>
+<p>Your memories are safe</p>
+<p class="c">[Button] People</p>
+<p class="c">[Button] Help</p>
+<p><b>Only you can open this library</b></p>
+<p>Invite family to view, download and add memories. Free for family.</p>
+<p class="c">[Button] Invite family</p>
+<p class="c">[Button] All 314</p>
+<p class="c">[Button] Videos 14</p>
+<p class="c">[Button] Photos 300</p>
+<p class="c">[Button] 1 hr 42 min Christmas morning, 1987</p>
+<p class="c">[Button] Linda and Diane, 1962</p>
+<p class="c">[Button] 58 min Lake week, summer 1991</p>
+<p class="c">[Button] The house on Maple Street</p>
+<p class="c">[Button] 1 hr 10 min Mom and Dad's 40th, 1989</p>
+<p class="c">[Button] First day of school, 1978</p>
+<p class="note">Why it works this way: The library is the exercise's typical one: 14 tapes and 300 photos.</p>
+</section>
+<section>
+<h3>3. Invite family</h3>
+<p class="meta">Address: index.html#invite-who · You are Linda, the owner</p>
+<p class="c">[Button] Back</p>
+<p><b>Invite family</b></p>
+<p>They'll see all 14 tapes and 300 photos.</p>
+<p class="c">[Field] Name: Diane</p>
+<p class="c">[Field] Role: Editor (choices: View only, Editor, Admin)</p>
+<p class="c">[Field] Email or mobile number: diane@example.com</p>
+<p class="c">[Button] Add person</p>
+<p class="c">[Button] From contacts</p>
+<p class="c">[Button] What can each role do?</p>
+<p>Free for family. Remove anyone any time; what they downloaded stays with them.</p>
+<p class="c">[Button] Send invite</p>
+<p class="note">Why it works this way: One screen: add several people by typing or from contacts, a role each, Editor preselected. The address shows on the row, and the screen says what they'll see. No review step: it's family photos, and Linda can remove anyone at once.</p>
+</section>
+<section>
+<h3>4. Invites sent</h3>
+<p class="meta">Address: index.html#invite-sent · You are Linda, the owner</p>
+<p><b>Invite sent</b></p>
+<p>We'll tell you when each person joins. Invites last 30 days.</p>
+<p>Diane</p>
+<p>Editor · diane@example.com</p>
+<p>Invited</p>
+<p class="c">[Button] Done</p>
+<p class="note">Why it works this way: Each person shows as Invited until they join. Linda hears when anyone joins, whoever invited them.</p>
+</section>
+<section>
+<h3>5. The message Diane gets</h3>
+<p class="meta">Address: index.html#diane-message · You are Diane, Linda's sister</p>
+<p>Email or text</p>
+<p>Legacybox</p>
+<p>Linda Hayes invited you to the family library</p>
+<p>Hi Diane, Linda Hayes invited you to the family's photos and videos on Legacybox.</p>
+<p>You can view, download and add photos and videos. It's free.</p>
+<p>This invite is only for you. It expires Sat, Mar 13.</p>
+<p class="c">[Button] View invite</p>
+<p class="note">Why it works this way: The message names Linda and Diane's role, and shows nothing from the library.</p>
+</section>
+<section>
+<h3>6. Diane opens the invite</h3>
+<p class="meta">Address: index.html#diane-invite · You are Diane, Linda's sister</p>
+<p><b>Linda Hayes invited you to the family library</b></p>
+<p>Your role: Editor</p>
+<p>View every tape and photo</p>
+<p>Download anything to keep</p>
+<p>Add photos and videos</p>
+<p>Free. No card needed.</p>
+<p class="c">[Button] Accept</p>
+<p class="c">[Button] Decline</p>
+<p class="note">Why it works this way: Before accepting, Diane sees Linda's name and her role, and nothing from the library.</p>
+</section>
+<section>
+<h3>7. Diane enters the code</h3>
+<p class="meta">Address: index.html#diane-code · You are Diane, Linda's sister</p>
+<p class="c">[Button] Back</p>
+<p><b>Enter your code</b></p>
+<p>We sent a 6-digit code to diane@example.com.</p>
+<p class="c">[Field] 6-digit code (empty)</p>
+<p class="c">[Button] Send a new code</p>
+<p>Work sample: any 6 digits work.</p>
+<p class="c">[Button] Join</p>
+<p class="note">Why it works this way: The code goes to the address Linda typed, so a forwarded invite doesn't work.</p>
+</section>
+<section>
+<h3>8. Diane in the library</h3>
+<p class="meta">Address: index.html#diane-library · You are Diane, Linda's sister</p>
+<p><b>The Hayes family</b></p>
+<p>Your memories are safe</p>
+<p>Shared by Linda Hayes Editor</p>
+<p>You're in, Diane. We've told Linda.</p>
+<p class="c">[Button] Add</p>
+<p class="c">[Button] All 314</p>
+<p class="c">[Button] Videos 14</p>
+<p class="c">[Button] Photos 300</p>
+<p class="c">[Button] 1 hr 42 min Christmas morning, 1987</p>
+<p class="c">[Button] Linda and Diane, 1962</p>
+<p class="c">[Button] 58 min Lake week, summer 1991</p>
+<p class="c">[Button] The house on Maple Street</p>
+<p class="c">[Button] 1 hr 10 min Mom and Dad's 40th, 1989</p>
+<p class="c">[Button] First day of school, 1978</p>
+<p class="note">Why it works this way: What Diane can do follows her role. Change it in People and come back.</p>
+</section>
+<section>
+<h3>9. Linda hears Diane joined</h3>
+<p class="meta">Address: index.html#linda-home · You are Linda, the owner</p>
+<p><b>Memories</b></p>
+<p>Your memories are safe</p>
+<p class="c">[Button] People</p>
+<p class="c">[Button] Help</p>
+<p>Diane joined as Editor.</p>
+<p class="c">[Button] See people</p>
+<p class="c">[Button] Remove Diane</p>
+<p><b>Choose a legacy contact</b></p>
+<p>The person who takes over your library if you can't. Nothing changes for them today.</p>
+<p class="c">[Button] Choose Diane</p>
+<p class="c">[Button] Not now</p>
+<p class="c">[Button] All 314</p>
+<p class="c">[Button] Videos 14</p>
+<p class="c">[Button] Photos 300</p>
+<p class="c">[Button] 1 hr 42 min Christmas morning, 1987</p>
+<p class="c">[Button] Linda and Diane, 1962</p>
+<p class="c">[Button] 58 min Lake week, summer 1991</p>
+<p class="c">[Button] The house on Maple Street</p>
+<p class="c">[Button] 1 hr 10 min Mom and Dad's 40th, 1989</p>
+<p class="c">[Button] First day of school, 1978</p>
+<p class="note">Why it works this way: The library is the exercise's typical one: 14 tapes and 300 photos.</p>
+</section>
+<section>
+<h3>10. People</h3>
+<p class="meta">Address: index.html#linda-people · You are Linda, the owner</p>
+<p class="c">[Button] Back</p>
+<p><b>People</b></p>
+<p>Linda Hayes (You)</p>
+<p>(423) 555-0118</p>
+<p>Owner</p>
+<p class="c">[Button] D Diane Editor Joined</p>
+<p><b>Choose a legacy contact</b></p>
+<p>The person who takes over your library if you can't. Nothing changes for them today.</p>
+<p class="c">[Button] Choose Diane</p>
+<p class="c">[Button] Not now</p>
+<p class="c">[Button] Invite family</p>
+<p class="note">Why it works this way: Linda sees everyone, their role and status. Tap a person to change their role, remove them or cancel an invite.</p>
+</section>
+<section>
+<h3>11. Choosing a legacy contact</h3>
+<p class="meta">Address: index.html#linda-name · You are Linda, the owner</p>
+<p class="c">[Button] Back</p>
+<p><b>Make Diane your legacy contact?</b></p>
+<p>Diane is asked to accept.</p>
+<p>Nothing changes for Diane today.</p>
+<p>You can change this any time. We confirm every change with you.</p>
+<p class="c">[Button] Ask Diane</p>
+<p class="c">[Button] Not now</p>
+<p class="note">Why it works this way: We ask about a legacy contact right after the first relative joins, never at checkout. They must accept.</p>
+</section>
+
+<h2>Daniel reports his mother's death</h2>
+<section>
+<h3>12. Report the loss of a loved one</h3>
+<p class="meta">Address: index.html#report-start · You are Daniel, Linda's son</p>
+<p class="c">[Button] Help</p>
+<p class="c">[Button] Talk to someone</p>
+<p><b>Report the loss of a loved one</b></p>
+<p>We'll take care of their library from here. Nothing can be deleted, and nothing more is charged.</p>
+<p>This takes about 5 minutes, and you don't need any documents to start.</p>
+<p class="c">[Button] The member is alive but can't manage the library</p>
+<p class="c">[Button] Start</p>
+<p class="c">[Button] Talk to someone instead</p>
+<p class="note">Why it works this way: No sign-in and no documents to start. Protecting a library can be undone, so it needs no proof.</p>
+</section>
+<section>
+<h3>13. Talk to someone (before sending)</h3>
+<p class="meta">Address: index.html#report-start · You are Daniel, Linda's son</p>
+<p class="c">[Button] Help</p>
+<p class="c">[Button] Talk to someone</p>
+<p><b>Report the loss of a loved one</b></p>
+<p>We'll take care of their library from here. Nothing can be deleted, and nothing more is charged.</p>
+<p>This takes about 5 minutes, and you don't need any documents to start.</p>
+<p class="c">[Button] The member is alive but can't manage the library</p>
+<p class="c">[Button] Start</p>
+<p class="c">[Button] Talk to someone instead</p>
+<div class="sheet"><p class="meta">The sheet that slides up:</p>
+<p><b>Talk to someone</b></p>
+<p class="c">[Button] Email us We reply by the next business day</p>
+<p class="c">[Button] Request a call We call you by the next business day</p>
+<p>1-800-555-0142</p>
+<p>Mon to Fri, 9 am to 6 pm Eastern</p>
+<p class="c">[Button] Close</p>
+</div>
+<p class="note">Why it works this way: No sign-in and no documents to start. Protecting a library can be undone, so it needs no proof.</p>
+</section>
+<section>
+<h3>14. Whose library</h3>
+<p class="meta">Address: index.html#report-her · You are Daniel, Linda's son</p>
+<p class="c">[Button] Back</p>
+<p>Report a loss</p>
+<p class="c">[Button] Talk to someone</p>
+<p>Step 1 of 5</p>
+<p><b>Whose library is it?</b></p>
+<p>Their name, plus the mobile number or email they used with us.</p>
+<p class="c">[Field] Their full name: Linda Hayes</p>
+<p class="c">[Field] Their mobile number or email: (423) 555-0118</p>
+<p class="c">[Button] I don't know either</p>
+<p class="c">[Button] Continue</p>
+<p class="note">Why it works this way: A name alone never matches: two women can share one. Phone or email finds the right library.</p>
+</section>
+<section>
+<h3>15. About him</h3>
+<p class="meta">Address: index.html#report-you · You are Daniel, Linda's son</p>
+<p class="c">[Button] Back</p>
+<p>Report a loss</p>
+<p class="c">[Button] Talk to someone</p>
+<p>Step 2 of 5</p>
+<p><b>About you</b></p>
+<p class="c">[Field] Your name: Daniel Hayes</p>
+<p class="c">[Field] Linda was my: mother (choices: mother, father, wife, husband, daughter, son, sister, brother, partner, someone else to me)</p>
+<p class="c">[Field] Your email: daniel.hayes@example.com</p>
+<p class="c">[Field] Your mobile number: (423) 555-0164</p>
+<p>Is a service coming up?</p>
+<p>If you need photos or videos for it, we'll put your request first.</p>
+<p class="c">[Field] Ticked: Yes, on Tue, Feb 23</p>
+<p class="c">[Field] Not ticked: No, or not yet</p>
+<p class="c">[Button] Continue</p>
+<p class="note">Why it works this way: The service date is optional. Families with a service coming go first whenever a person is needed.</p>
+</section>
+<section>
+<h3>16. Confirming the death</h3>
+<p class="meta">Address: index.html#report-proof · You are Daniel, Linda's son</p>
+<p class="c">[Button] Back</p>
+<p>Report a loss</p>
+<p class="c">[Button] Talk to someone</p>
+<p>Step 3 of 5</p>
+<p><b>How should we confirm the death?</b></p>
+<p>This protects Linda's library. Choose whichever is easier.</p>
+<p class="c">[Field] Ticked: Ask the funeral homeNo documents. We contact them and aim to hear back by the next business day.</p>
+<p class="c">[Field] Funeral home: Maple Grove Funeral Home</p>
+<p class="c">[Field] Town or city: Chattanooga, TN</p>
+<p class="c">[Field] Not ticked: I give Maple Grove Funeral Home permission to confirm to Legacybox that Linda died, the date, and how they know me.</p>
+<p class="c">[Field] Not ticked: Send the death certificateA photo is fine. We confirm it with the funeral home on it.</p>
+<p class="c">[Field] Not ticked: I don't have either yetThat's all right. The library is protected either way. Add this when you're ready.</p>
+<p class="c">[Button] Continue</p>
+<p class="note">Why it works this way: A certificate can take weeks; a funeral home can confirm in a day. A photo alone opens nothing.</p>
+</section>
+<section>
+<h3>17. ID check</h3>
+<p class="meta">Address: index.html#report-id · You are Daniel, Linda's son</p>
+<p class="c">[Button] Back</p>
+<p>Report a loss</p>
+<p class="c">[Button] Talk to someone</p>
+<p>Step 4 of 5</p>
+<p><b>Confirm it's you</b></p>
+<p>You haven't used Linda's library before, so we ask for a photo of your ID and a selfie. It takes a few minutes.</p>
+<p>A specialist company checks it and tells us only whether it passed. We don't keep your ID.</p>
+<p>If it doesn't work, nothing is lost. Someone on our team will do it with you on a short video call.</p>
+<p class="c">[Button] Start the check</p>
+<p class="note">Why it works this way: ID only for someone the library has never met. A failed check goes to a person, never a no.</p>
+</section>
+<section>
+<h3>18. Check and send</h3>
+<p class="meta">Address: index.html#report-review · You are Daniel, Linda's son</p>
+<p class="c">[Button] Back</p>
+<p>Report a loss</p>
+<p class="c">[Button] Talk to someone</p>
+<p>Step 5 of 5</p>
+<p><b>Check and send</b></p>
+<p>Whose library</p>
+<p>Linda Hayes(423) 555-0118</p>
+<p class="c">[Button] Edit</p>
+<p>You</p>
+<p>Daniel Hayes · Linda was my mother</p>
+<p class="c">[Button] Edit</p>
+<p>Service</p>
+<p>Tue, Feb 23</p>
+<p class="c">[Button] Edit</p>
+<p>Confirming with</p>
+<p>Maple Grove Funeral Home, with your permission</p>
+<p class="c">[Button] Edit</p>
+<p>ID check</p>
+<p class="c">[Button] Start the check</p>
+<p><b>When you send this</b></p>
+<p>Linda's library is protected. Nothing can be deleted.</p>
+<p>Nothing more is charged to Linda's card.</p>
+<p>Promotional emails stop, to Linda and to you.</p>
+<p>One person on our team handles your request.</p>
+<p>Good to know</p>
+<p>A short notice also goes to Linda's phone, as it does for every report, in case one is made by mistake. You can ignore it.</p>
+<p class="c">[Button] Send</p>
+<p class="note">Why it works this way: This form keeps its review step: a report protects a library and notifies Linda, so he checks it once.</p>
+</section>
+<section>
+<h3>19. What happens next (the day he reports it)</h3>
+<p class="meta">Address: index.html#status · You are Daniel, Linda's son</p>
+<p class="c">[Button] Talk to someone</p>
+<p><b>We're sorry about your mother, Daniel.</b></p>
+<p>Linda's library is safe. Here's what happens next.</p>
+<p><b>What happens next</b></p>
+<p>Thu, Feb 18 · today</p>
+<p>Library protected</p>
+<p>Done. No proof needed.</p>
+<p>NowWe aim for Fri, Feb 19</p>
+<p>Maple Grove Funeral Home confirms</p>
+<p>Then you can view and download everything, in time for the service on Tuesday. If they're slow, Renee calls them.</p>
+<p>The same day</p>
+<p>We tell Linda's close family</p>
+<p>No legacy contact was chosen, so the family has 7 days to raise a concern. You see our note first.</p>
+<p>Fri, Feb 26</p>
+<p>Ownership transfers to you</p>
+<p>No approval needed. If the date moves, Renee tells you that day.</p>
+<p>After that</p>
+<p>Nothing to pay for 90 days</p>
+<p>We never charge Linda's card again.</p>
+<p><b>Meanwhile</b></p>
+<p>Nothing in Linda's library can be deleted.</p>
+<p>Nothing more is charged to Linda's card.</p>
+<p>Anyone Linda shared with keeps their access.</p>
+<p>Linda's original tapes and photos were sent back to Linda's home.</p>
+<p>You can view the library once Maple Grove Funeral Home confirms. This check protects Linda's library.</p>
+<p><b>Renee is handling your request</b></p>
+<p>Support team · your replies go to Renee</p>
+<p class="c">[Button] Email Renee</p>
+<p class="c">[Button] Request a call</p>
+<p>We emailed this page to daniel.hayes@example.com.</p>
+<p class="note">Why it works this way: Protect, then view, then own. A simple timeline: done, now, next, each with a date.</p>
+</section>
+<section>
+<h3>20. Talk to Renee (after sending)</h3>
+<p class="meta">Address: index.html#status · You are Daniel, Linda's son</p>
+<p class="c">[Button] Talk to someone</p>
+<p><b>We're sorry about your mother, Daniel.</b></p>
+<p>Linda's library is safe. Here's what happens next.</p>
+<p><b>What happens next</b></p>
+<p>Thu, Feb 18 · today</p>
+<p>Library protected</p>
+<p>Done. No proof needed.</p>
+<p>NowWe aim for Fri, Feb 19</p>
+<p>Maple Grove Funeral Home confirms</p>
+<p>Then you can view and download everything, in time for the service on Tuesday. If they're slow, Renee calls them.</p>
+<p>The same day</p>
+<p>We tell Linda's close family</p>
+<p>No legacy contact was chosen, so the family has 7 days to raise a concern. You see our note first.</p>
+<p>Fri, Feb 26</p>
+<p>Ownership transfers to you</p>
+<p>No approval needed. If the date moves, Renee tells you that day.</p>
+<p>After that</p>
+<p>Nothing to pay for 90 days</p>
+<p>We never charge Linda's card again.</p>
+<p><b>Meanwhile</b></p>
+<p>Nothing in Linda's library can be deleted.</p>
+<p>Nothing more is charged to Linda's card.</p>
+<p>Anyone Linda shared with keeps their access.</p>
+<p>Linda's original tapes and photos were sent back to Linda's home.</p>
+<p>You can view the library once Maple Grove Funeral Home confirms. This check protects Linda's library.</p>
+<p><b>Renee is handling your request</b></p>
+<p>Support team · your replies go to Renee</p>
+<p class="c">[Button] Email Renee</p>
+<p class="c">[Button] Request a call</p>
+<p>We emailed this page to daniel.hayes@example.com.</p>
+<div class="sheet"><p class="meta">The sheet that slides up:</p>
+<p><b>Talk to Renee</b></p>
+<p class="c">[Button] Email Renee Renee replies by the next business day</p>
+<p class="c">[Button] Request a call Renee calls you by the next business day</p>
+<p>1-800-555-0142</p>
+<p>Ask for Renee · Mon to Fri, 9 am to 6 pm Eastern</p>
+<p class="c">[Button] Close</p>
+</div>
+<p class="note">Why it works this way: Protect, then view, then own. A simple timeline: done, now, next, each with a date.</p>
+</section>
+<section>
+<h3>21. He can view and download</h3>
+<p class="meta">Address: index.html#status · You are Daniel, Linda's son</p>
+<p class="c">[Button] Talk to someone</p>
+<p><b>You can now view and download Linda's library.</b></p>
+<p>Maple Grove Funeral Home confirmed today: 14 tapes and 300 photos.</p>
+<p class="c">[Button] Open Linda's library</p>
+<p><b>Next: tell us who to write to</b></p>
+<p>Before ownership transfers, we let Linda's close family know. You see the note before it goes.</p>
+<p class="c">[Button] Add close family</p>
+<p><b>What happens next</b></p>
+<p>Thu, Feb 18</p>
+<p>Library protected</p>
+<p>Done. No proof needed.</p>
+<p>Fri, Feb 19</p>
+<p>Maple Grove Funeral Home confirms</p>
+<p>Then you can view and download everything, in time for the service on Tuesday. If they're slow, Renee calls them.</p>
+<p>NowThe same day</p>
+<p>We tell Linda's close family</p>
+<p>No legacy contact was chosen, so the family has 7 days to raise a concern. You see our note first.</p>
+<p>Fri, Feb 26</p>
+<p>Ownership transfers to you</p>
+<p>No approval needed. If the date moves, Renee tells you that day.</p>
+<p>After that</p>
+<p>Nothing to pay for 90 days</p>
+<p>We never charge Linda's card again.</p>
+<p><b>Renee is handling your request</b></p>
+<p>Support team · your replies go to Renee</p>
+<p class="c">[Button] Email Renee</p>
+<p class="c">[Button] Request a call</p>
+<p class="note">Why it works this way: Viewing opens with no approval, because nobody was invited or chosen. Ownership still waits a week, for Linda and the family.</p>
+</section>
+<section>
+<h3>22. The close family</h3>
+<p class="meta">Address: index.html#family-list · You are Daniel, Linda's son</p>
+<p class="c">[Button] Back</p>
+<p>Close family</p>
+<p class="c">[Button] Talk to someone</p>
+<p><b>Linda's close family</b></p>
+<p>Spouse, children, parents, brothers and sisters. We write to each once.</p>
+<p>Diane</p>
+<p>Linda's sister · diane@example.com</p>
+<p class="c">[Button] Remove</p>
+<p class="c">[Button] Add someone</p>
+<p class="c">[Field] Not ticked: This is everyone in Linda's close family, as far as I know.</p>
+<p class="c">[Button] Preview the note</p>
+<p class="note">Why it works this way: He confirms the list is complete and sees the note first. We never announce a death.</p>
+</section>
+<section>
+<h3>23. The note to the family</h3>
+<p class="meta">Address: index.html#family-preview · You are Daniel, Linda's son</p>
+<p class="c">[Button] Edit the list</p>
+<p>Preview</p>
+<p class="c">[Button] Talk to someone</p>
+<p><b>Here's the note</b></p>
+<p>One each. Nothing goes until you send it.</p>
+<p>Legacybox</p>
+<p>Diane, we're writing about Linda Hayes's Legacybox library: the family tapes and photos Linda had digitized.</p>
+<p>Daniel Hayes has asked to take it over. Linda was Daniel's mother.</p>
+<p>If that's fine, there's nothing to do. If you'd like to talk first, tell us before Fri, Feb 26 and Renee from our support team will call you.</p>
+<p>That's fine</p>
+<p>I'd like to talk first</p>
+<p>This note is for family who already know Linda has died. Please tell anyone who hasn't heard yourself first.</p>
+<p class="c">[Button] Send</p>
+<p class="c">[Button] Edit the list</p>
+<p class="note">Why it works this way: He confirms the list is complete and sees the note first. We never announce a death.</p>
+</section>
+<section>
+<h3>24. Ownership transfers</h3>
+<p class="meta">Address: index.html#status · You are Daniel, Linda's son</p>
+<p class="c">[Button] Talk to someone</p>
+<p><b>Linda's library is now yours.</b></p>
+<p>Nobody raised a concern, so ownership transferred today.</p>
+<p class="c">[Button] Open the library</p>
+<p><b>Good to know</b></p>
+<p>Until Thu, May 27, nothing can be deleted and nobody can be removed. A 90-day safeguard on every transfer.</p>
+<p>Nothing is owed until Thu, May 27. To keep it going: $10 a month or $96 a year, on your own card.</p>
+<p>If nobody pays, everyone hears at least 7 days before viewing pauses. Then it's download-only for a year.</p>
+<p>We told the family you listed: “Daniel now owns Linda's library.”</p>
+<p><b>What happens next</b></p>
+<p>Thu, Feb 18</p>
+<p>Library protected</p>
+<p>Done. No proof needed.</p>
+<p>Fri, Feb 19</p>
+<p>Maple Grove Funeral Home confirms</p>
+<p>Then you can view and download everything, in time for the service on Tuesday. If they're slow, Renee calls them.</p>
+<p>Fri, Feb 19</p>
+<p>We tell Linda's close family</p>
+<p>No legacy contact was chosen, so the family has 7 days to raise a concern. You see our note first.</p>
+<p>Fri, Feb 26</p>
+<p>Ownership transfers to you</p>
+<p>No approval needed. If the date moves, Renee tells you that day.</p>
+<p>NowAfter that</p>
+<p>Nothing to pay for 90 days</p>
+<p>We never charge Linda's card again.</p>
+<p><b>Renee is handling your request</b></p>
+<p>Support team · your replies go to Renee</p>
+<p class="c">[Button] Email Renee</p>
+<p class="c">[Button] Request a call</p>
+<p class="note">Why it works this way: The rules said yes on the date. A transfer can be undone for 90 days, and paying never decides who owns the library.</p>
+</section>
+<section>
+<h3>25. A week later: one email</h3>
+<p class="meta">Address: index.html#status · You are Daniel, Linda's son</p>
+<p class="c">[Button] Talk to someone</p>
+<p>About a week after the transfer. The one message a person sends themselves, from a draft they can change. It asks for nothing and sells nothing.</p>
+<p>Renee at Legacybox</p>
+<p>Linda's library</p>
+<p>Daniel,</p>
+<p>It's Renee at Legacybox. I handled your request these past weeks, and I wanted to write once more.</p>
+<p>Linda's library is yours now, and everything in it is just as it was left. There's nothing you need to do.</p>
+<p>I hope the service was what you wanted for your mother.</p>
+<p>If you ever need anything, reply here and it comes straight to me.</p>
+<p>Renee</p>
+<p class="note">Why it works this way: This isn't a death product. Care shows in one plain email from a real person.</p>
+</section>
+<section>
+<h3>26. If he is the legacy contact</h3>
+<p class="meta">Address: index.html#status · You are Daniel, Linda's son</p>
+<p class="c">[Button] Talk to someone</p>
+<p><b>We're sorry about your mother, Daniel.</b></p>
+<p>You're Linda's legacy contact. Here's what happens next.</p>
+<p class="c">[Button] Open Linda's library</p>
+<p><b>What happens next</b></p>
+<p>Thu, Feb 18 · today</p>
+<p>Library protected</p>
+<p>Done. No proof needed.</p>
+<p>NowWe aim for Fri, Feb 19</p>
+<p>Maple Grove Funeral Home confirms</p>
+<p>If they're slow, Renee calls them.</p>
+<p>Thu, Feb 25</p>
+<p>Ownership transfers to you</p>
+<p>Linda chose you, so nobody else is asked and no ID is needed.</p>
+<p>After that</p>
+<p>Nothing to pay for 90 days</p>
+<p>We never charge Linda's card again.</p>
+<p><b>Meanwhile</b></p>
+<p>Nothing in Linda's library can be deleted.</p>
+<p>Nothing more is charged to Linda's card.</p>
+<p>You and everyone Linda invited can still view and download.</p>
+<p>Linda's original tapes and photos were sent back to Linda's home.</p>
+<p><b>Renee is handling your request</b></p>
+<p>Support team · your replies go to Renee</p>
+<p class="c">[Button] Email Renee</p>
+<p class="c">[Button] Request a call</p>
+<p>We emailed this page to daniel.hayes@example.com.</p>
+<p class="note">Why it works this way: If Linda chose him as legacy contact: no ID, nobody asked, ownership on day 7. That's the reason to choose one.</p>
+</section>
+<section>
+<h3>27. If her details don't match</h3>
+<p class="meta">Address: index.html#status · You are Daniel, Linda's son</p>
+<p class="c">[Button] Talk to someone</p>
+<p><b>Thank you, Daniel. We're sorry about your mother.</b></p>
+<p>We couldn't find Linda's library from those details. Renee is looking now and will write by Friday, Feb 19.</p>
+<p>Usually a phone number or email has changed. Renee can search by the address we returned the originals to, or the order number on the box.</p>
+<p>You don't need to do anything. The moment we find it, it's protected.</p>
+<p class="c">[Button] Try different details</p>
+<p><b>Renee is handling your request</b></p>
+<p>Support team · your replies go to Renee</p>
+<p class="c">[Button] Email Renee</p>
+<p class="c">[Button] Request a call</p>
+<p class="note">Why it works this way: Nothing matched, so nothing opens. Software never turns a family away: a person takes it from here.</p>
+</section>
+<section>
+<h3>28. If the request is paused</h3>
+<p class="meta">Address: index.html#status · You are Daniel, Linda's son</p>
+<p class="c">[Button] Talk to someone</p>
+<p><b>We've paused your request, Daniel.</b></p>
+<p>Something needs a closer check, and Renee is on it.</p>
+<p>The library is still protected, and nothing is charged.</p>
+<p>Viewing and downloading are paused for now.</p>
+<p>Renee will write by Monday, Feb 22. We're sorry to add a wait.</p>
+<p><b>Renee is handling your request</b></p>
+<p>Support team · your replies go to Renee</p>
+<p class="c">[Button] Email Renee</p>
+<p class="c">[Button] Request a call</p>
+<p class="note">Why it works this way: One tap paused it and closed any viewing. A person at support works out what the tap means. Daniel isn't told who answered.</p>
+</section>
+
+<h2>Linda, if she is alive</h2>
+<section>
+<h3>29. The notice Linda gets</h3>
+<p class="meta">Address: index.html#alive-notice · You are Linda, and you are alive</p>
+<p>Text message to Linda, the channel she chose for account notices</p>
+<p>Legacybox</p>
+<p>Linda, we received a request to take over your Legacybox library. If you didn't expect this, tap below and we'll stop it right away. Nothing in your library has changed.</p>
+<p class="c">[Button] I'm here. Stop this.</p>
+<p>We'll never ask for a password or a code to stop this. You can also stop it in the Legacybox app.</p>
+<p>If Linda doesn't respond, the same message goes to her email the next day, and to both the day before a transfer. 3 messages at most. Nobody phones her.</p>
+<p class="note">Why it works this way: Modelled on a bank's “was this you?” One message, one button, no password, no form. It says what was asked, not that she was reported dead.</p>
+</section>
+<section>
+<h3>30. After she taps</h3>
+<p class="meta">Address: index.html#alive-stopped · You are Linda, and you are alive</p>
+<p><b>Thank you, Linda. We've stopped it.</b></p>
+<p>Nothing in your library has changed, and there's nothing else to do. Nobody will phone you unless you ask.</p>
+<p>To ask what happened, call 1-800-555-0142 or email support@example.com.</p>
+<p class="c">[Button] Open your library</p>
+<p class="note">Why it works this way: The tap pauses the request at once. Nobody phones her unless she asks.</p>
+</section>
+
+<h2>Help articles</h2>
+<section>
+<h3>31. Share your library</h3>
+<p class="meta">Address: index.html#help-sharing</p>
+<p class="c">[Button] Help</p>
+<p><b>Share your library with family</b></p>
+<p>Live the day sharing opens</p>
+<p><b>Who can I invite?</b></p>
+<p>Anyone in your family aged 13 or over. Each person gets their own invite by email or text and confirms it with a code. Free on both plans.</p>
+<p><b>What can they do?</b></p>
+<p>You pick a role for each person. View only: view and download. Editor: also add photos and videos. Admin: also invite and remove people. Only you, the owner, can delete memories, choose a legacy contact and see billing.</p>
+<p><b>What will they see?</b></p>
+<p>Everything in the library. An invite opens all of it.</p>
+<p><b>How do I remove someone?</b></p>
+<p>Open People, tap their name and choose Remove. Access ends at once. Anything they downloaded stays with them.</p>
+<p><b>What's a legacy contact?</b></p>
+<p>The one person who takes over your library if you can't. Choose them from the people you've invited. Nothing changes for them today, and you can change it any time.</p>
+<p><b>What if a payment fails?</b></p>
+<p>A 30-day grace period: nothing changes. After that, anyone you invited can start paying, and everyone hears at least 7 days before anything changes. Then the library is download-only for a year, and after that archived, not deleted.</p>
+<p class="note">Why it works this way: Both articles go live on the day their half opens.</p>
+</section>
+<section>
+<h3>32. When a loved one has died</h3>
+<p class="meta">Address: index.html#help-death</p>
+<p class="c">[Button] Help</p>
+<p><b>When a loved one has died</b></p>
+<p>Live the day the form opens</p>
+<p><b>What should I do?</b></p>
+<p>Use the form, any time. It takes about 5 minutes and needs no documents to start. Or email or call us.</p>
+<p><b>What happens right away?</b></p>
+<p>The library is protected: nothing can be deleted, and nothing more is charged. One person on our support team handles your request.</p>
+<p><b>How do you confirm it?</b></p>
+<p>Give us the funeral home and your permission, or send a photo of the death certificate. If you haven't used the library before, we also check your ID on your phone.</p>
+<p><b>When can I view the photos and videos?</b></p>
+<p>As soon as the death is confirmed. We aim for the next business day.</p>
+<p><b>When does ownership transfer to me?</b></p>
+<p>If you're the legacy contact, 7 days after you tell us. If not, we tell the close family first, and it transfers 7 days later unless someone raises a concern.</p>
+<p><b>What about money?</b></p>
+<p>Nothing is owed for at least 90 days after the transfer. Anything charged after the date of death is refunded.</p>
+<p><b>What if the family doesn't agree?</b></p>
+<p>We don't choose between relatives. The library stays protected and free while the family settles it, and close relatives can still view and download.</p>
+<p><b>I'm the member, and I'm alive.</b></p>
+<p>We're sorry. Tap “I'm here. Stop this.” in our message or in the app, and it stops at once. Nothing in your library has changed.</p>
+<p class="note">Why it works this way: Both articles go live on the day their half opens.</p>
+</section>
+
+</main>
+</body>
+</html>

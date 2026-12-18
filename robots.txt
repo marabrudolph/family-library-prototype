@@ -1,0 +1,4 @@
+# A work sample, kept out of search results by the "noindex" tag on each page.
+# Fetching is allowed, so a reviewer's own tools can read it.
+User-agent: *
+Allow: /

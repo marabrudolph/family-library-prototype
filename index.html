@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Work sample: Keeping the library in the family</title>
+  <meta name="claude:search" content="A clickable prototype for a product manager work sample about sharing a family photo and video library. It shows a member inviting her sister, and a son asking to take over the library after his mother has died. All people and data are made up, and it is not a Legacybox product.">
+  <link rel="alternate" type="text/html" href="text.html" title="Every screen as text">
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- For readers and tools that don't run scripts: what this is, and where to read every screen as text. -->
+  <noscript>
+    <div style="max-width:40rem;margin:2rem auto;padding:0 1.25rem;font:16px/1.5 system-ui,sans-serif">
+      <h1>Keeping the library in the family</h1>
+      <p>A clickable prototype for a product manager work sample by Mara Rudolph. All people and data are made up, nothing is sent or stored, and it is not a Legacybox product.</p>
+      <p>It covers two paths: a member invites her sister and picks her role, and the sister accepts and opens the library; and a son tells us his mother, the member, has died, asks to take over her library, and sees what happens next, when, and what happens to the memories meanwhile.</p>
+      <p>The clickable version needs JavaScript. <a href="text.html">Read every screen as text</a>.</p>
+    </div>
+  </noscript>
+  <!-- The work sample's own frame: top bar, the app, and the side panel. -->
+  <header class="topbar" id="topbar"></header>
+  <main class="stage">
+    <div class="device" id="device">
+      <!-- iPhone dressing for the frame. Hidden on a real phone. -->
+      <div class="statusbar" aria-hidden="true">
+        <span class="sb-time">9:41</span>
+        <span class="sb-island"></span>
+        <span class="sb-icons">
+          <svg viewBox="0 0 18 12" width="18" height="12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+          <svg viewBox="0 0 27 13" width="27" height="13"><rect x="0.5" y="0.5" width="23" height="12" rx="3.5" fill="none" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="20" height="9" rx="2"/><rect x="25" y="4" width="2" height="5" rx="1" opacity=".4"/></svg>
+        </span>
+      </div>
+      <div class="scroller" id="scroller">
+        <div class="screen" id="screen"></div>
+      </div>
+      <div class="overlay" id="overlay" hidden></div>
+      <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+      <div class="homebar" aria-hidden="true"></div>
+    </div>
+    <aside class="panel" id="panel" hidden></aside>
+  </main>
+  <div class="menu-wrap" id="menu" hidden></div>
+
+  <!-- Rules first, then words, then the screens. -->
+  <script src="rules.js"></script>
+  <script src="words.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
