@@ -14,15 +14,6 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- For readers and tools that don't run scripts: what this is, and where to read every screen as text. -->
-  <noscript>
-    <div style="max-width:40rem;margin:2rem auto;padding:0 1.25rem;font:16px/1.5 system-ui,sans-serif">
-      <h1>Keeping the library in the family</h1>
-      <p>A clickable prototype for a product manager work sample by Mara Rudolph. All people and data are made up, nothing is sent or stored, and it is not a Legacybox product.</p>
-      <p>It covers two paths: a member invites her sister and picks her role, and the sister accepts and opens the library; and a son tells us his mother, the member, has died, asks to take over her library, and sees what happens next, when, and what happens to the memories meanwhile.</p>
-      <p>The clickable version needs JavaScript. <a href="text.html">Read every screen as text</a>.</p>
-    </div>
-  </noscript>
   <!-- The work sample's own frame: top bar, the app, and the side panel. -->
   <header class="topbar" id="topbar"></header>
   <main class="stage">
@@ -37,7 +28,13 @@
         </span>
       </div>
       <div class="scroller" id="scroller">
-        <div class="screen" id="screen"></div>
+        <!-- What a reader or tool sees before (or without) the scripts. The app replaces it on its first screen. -->
+        <div class="screen" id="screen">
+          <h1 class="title">Keeping the library in the family</h1>
+          <p class="body">A clickable prototype for a product manager work sample by Mara Rudolph. All people and data are made up, nothing is sent or stored, and it is not a Legacybox product.</p>
+          <p class="body">It covers two paths. A member invites her sister and picks her role, and the sister accepts and opens the library. A son tells us his mother, the member, has died, asks to take over her library, and sees what happens next, when, and what happens to the memories meanwhile.</p>
+          <p class="body">The clickable version needs JavaScript. <a href="text.html">Read every screen as text</a>.</p>
+        </div>
       </div>
       <div class="overlay" id="overlay" hidden></div>
       <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
