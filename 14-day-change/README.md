@@ -8,6 +8,7 @@ The change: ownership waits 14 days instead of 7, anyone who didn't already have
 | --- | --- |
 | `index.html` | The note: how the change fits the plan and what it affects. Start here. |
 | `brief.pdf` | The one-page brief with the changes marked. |
+| `for-ai-agents.md` | The note, the brief, the changed wording and every screen in one text file, for AI agents. |
 | `prototype/` | The prototype with a Before/After switch. Changed words are highlighted. |
 | `prototype/change.js` | Every changed rule and line, in one file. `rules.js` and `words.js` are exact copies of the originals. |
 
