@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The 14-day change</title>
+<link rel="icon" href="data:,">
+<style>
+  @page { size: 8.5in 11in; margin: 0.6in 0.75in; }
+  :root { --green: #0b3d38; --ink: #17211f; --muted: #5d6966; --line: #dde2de; --mark: #cfe4ff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fafbf8; color: var(--ink); font: 16px/1.5 "PT Sans", "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 46rem; margin: 0 auto; padding: 2.25rem 1.25rem 4rem; }
+  h1 { font: 700 1.7rem/1.2 "Avenir Next", "Helvetica Neue", sans-serif; color: var(--green); margin: 0 0 .25rem; }
+  h2 { font: 700 1.1rem/1.3 "Avenir Next", "Helvetica Neue", sans-serif; color: var(--green); margin: 1.6rem 0 .4rem; }
+  p { margin: 0 0 .6rem; }
+  .by { color: var(--muted); }
+  .open { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1rem 0 0; }
+  .open a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.1rem; border: 1.5px solid var(--green); border-radius: 999px; color: var(--green); text-decoration: none; font-weight: 700; }
+  .open a.main { background: var(--green); color: #fff; }
+  a { color: var(--green); }
+  table { border-collapse: collapse; width: 100%; margin: .5rem 0 .75rem; }
+  th, td { text-align: left; vertical-align: top; padding: .5rem .75rem .5rem 0; border-top: 1px solid var(--line); }
+  thead th { border-top: 0; border-bottom: 1.5px solid var(--green); color: var(--muted); font-weight: 400; padding-top: 0; }
+  tbody th { width: 9.5rem; }
+  mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 1px 3px; margin: 0 -3px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  ul, ol { margin: 0 0 .6rem; padding-left: 1.2rem; } li { margin-bottom: .35rem; }
+  @media (max-width: 560px) {
+    thead { display: none; }
+    tbody th, tbody td { display: block; width: auto; border: 0; padding: .1rem 0; }
+    tbody tr { display: block; border-top: 1px solid var(--line); padding: .6rem 0; }
+    td::before { content: attr(data-l) ": "; color: var(--muted); }
+  }
+  @media print { body { background: #fff; font-size: 10pt; line-height: 1.32; } main { max-width: none; padding: 0; } h1 { font-size: 17pt; } h2 { font-size: 12pt; margin-top: 9pt; } .open { display: none; } th, td { padding-top: 3pt; padding-bottom: 3pt; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>The 14-day change</h1>
+  <p class="by">Mara Rudolph · Legacybox work sample · a follow-up to our call</p>
+  <p>The lawyer's rule: ownership waits 14 days, not 7. Anyone who didn't already have access waits those 14 days to view and download too. And we email the member's own address first.</p>
+  <p class="open"><a class="main" href="prototype/index.html?screen=statusT0">Open the prototype</a><a href="brief.pdf">Read the revised brief</a></p>
+
+  <h2>How it fits the plan</h2>
+  <p>The 14 days start when we email Linda, the member, on the day her son Daniel reports her death. Every check runs inside them, so he waits 14 days, not 14 plus 7.</p>
+  <table>
+    <thead><tr><th></th><th>Original plan</th><th>With the change</th></tr></thead>
+    <tbody>
+      <tr><th><a href="prototype/index.html?screen=lindaNotice">Death reported</a><br>Thu, Feb 18</th><td data-l="Original plan">Library protected. Linda is told first, by the contact method she chose.</td><td data-l="With the change">Same. The only difference: <mark>the first message is always an email, even if she chose text.</mark></td></tr>
+      <tr><th><a href="prototype/index.html?screen=statusT1">Checks passed</a><br>Fri, Feb 19</th><td data-l="Original plan">Daniel can view and download.</td><td data-l="With the change"><mark>Daniel hears that every check has passed, and the date the library opens and becomes his.</mark> Until then he sees a short reason for the wait and can reach Renee, his support agent, any time.</td></tr>
+      <tr><th><a href="prototype/index.html?screen=statusT2">Ownership transfers</a></th><td data-l="Original plan">Fri, Feb 26</td><td data-l="With the change"><mark>Thu, Mar 4. Daniel becomes the owner, with full access from that day.</mark></td></tr>
+      <tr><th>Family Linda<br>already invited</th><td data-l="Original plan">Keep their access and roles.</td><td data-l="With the change">Same.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>What it affects</h2>
+  <ul>
+    <li><b>A headline metric.</b> "2 weeks → 2 days" can't hold, because a relative without access is back to today's wait. I'd replace it with 95% of death reports getting a first reply within 2 business days.</li>
+    <li><b>Photos for a service.</b> Daniel can add a service date if there is one. If it falls inside the 14 days, <a href="prototype/index.html?screen=statusT0">his next screen</a> brings in Renee, because that needs a person.</li>
+    <li><b>Possibly the ticket target.</b> Families who wait may write in more. I'd keep 150 → 75 and watch the after-a-death tickets on their own.</li>
+  </ul>
+
+  <h2>Why inviting family early matters even more</h2>
+  <p>This was already the number to move, and the app already prompts new members to do it. The change raises the stakes, because family who are already in can keep viewing and downloading. Only ownership takes the 14 days. At the target of 6,000 shared libraries, 15% of members, about 11 of the 75 families who report a death each month would have someone in already. The other 64 would wait to see anything.</p>
+
+  <h2>What I'd ask the lawyer, by Jan 13</h2>
+  <ol>
+    <li>Does the law require the wait on viewing and downloading, or is it a precaution?</li>
+    <li>Could a relative who has passed every check have a few photos for a service? He'd describe what he's looking for, and Renee would find and send up to 10. He wouldn't browse the library.</li>
+    <li>Do the 14 days start when the email is sent, even if it bounces? I've assumed a bounced email doesn't count.</li>
+    <li>Could a legacy contact take ownership sooner, since the member chose them? I've assumed they wait 14 days too.</li>
+  </ol>
+  <p class="by">Dates, the 95%, the 10 photos and the 11 of 75 are my assumptions. The 11 assumes deaths are spread evenly across libraries.</p>
+</main>
+</body>
+</html>
